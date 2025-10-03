@@ -1,0 +1,109 @@
+/* General */
+ body{
+   color: black;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0; /*quitar relleno*/
+    background-color: cornflowerblue;
+    }
+header {
+    text-align: center;
+    background-color: #021a29;
+    color: white;
+    padding: 20px 0;
+    font-size: 28px;
+    text-shadow: 2px 2px 5px #000000;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: dodgerblue;
+    padding: 10px;
+}
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+nav ul li {
+    display: inline;
+}
+nav ul li a{
+    text-decoration: none;
+    color:azure;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav ul li a:hover {
+    color: rgb(0,0,0);
+}
+nav form{
+    display: flex;
+    gap: 5px;
+}
+nav input [type="search"]{
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+}
+nav input [type="submint"]{
+    background-color: #000000;
+    color:lightslategray;
+    border: none;
+    border-radius: 5px 10px;
+    cursor:pointer;
+}
+nav input [type="submint"]:hover{
+    background-color: lightskyblue;
+}
+main{
+    display: flex;
+    margin: 25px;
+    gap: 25px;
+}
+main article p{
+    text-align: center;
+    font-size: 26px;
+}
+article{
+    flex:4;
+    background-color: #A6E3E9;
+    padding: 25px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+article h2{
+    text-align: center;
+    font-size: 25px;
+    color: black;
+}
+article h3{
+    text-align: center;
+    color: #021a29;
+    margin-top: top;
+}
+aside h2{
+    color:#000000;
+}
+aside ul{
+    list-style: disc;
+    padding-left: 20px;
+}
+aside ul li a{
+    text-decoration: none;
+    color:#000000;
+}
+aside ul li a:hover{
+    color:steelblue;
+}
+footer{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: darkblue;
+    color: #C9CDCF;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
